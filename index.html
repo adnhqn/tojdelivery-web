@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="tojdelivery — заказать еду и продукты с доставкой.">
+    <meta name="theme-color" content="#fffaf5">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <title>tojdelivery</title>
+    <style>
+      html { color-scheme: light dark; }
+      body { margin: 0; background: #fffaf5; color: #281b23; font: 1rem system-ui, sans-serif; }
+      #startup { display: grid; place-items: center; min-height: 100dvh; padding: 1rem; box-sizing: border-box; }
+      @media (prefers-color-scheme: dark) { body { background: #1b141a; color: #fff6f0; } }
+    </style>
+    <script src="startup.js" defer></script>
+    <script src="flutter_bootstrap.js" defer></script>
+  </head>
+  <body>
+    <div id="startup" role="status">Загрузка tojdelivery…</div>
+    <noscript>Для работы tojdelivery включите JavaScript.</noscript>
+  </body>
+</html>
