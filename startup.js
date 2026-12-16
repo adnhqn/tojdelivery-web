@@ -1,5 +1,5 @@
 const startup = document.getElementById('startup');
-const bootstrap = document.querySelector('script[src="flutter_bootstrap.js"]');
+const bootstrap = document.querySelector('script[src^="flutter_bootstrap.js"]');
 
 bootstrap.addEventListener('error', () => {
   startup.textContent = 'Не удалось загрузить tojdelivery. Обновите страницу.';
