@@ -24,13 +24,15 @@
         @keyframes pulse { from { transform: scale(.92); opacity: .76; } to { transform: scale(1.04); opacity: 1; } }
       }
     </style>
+    <link rel="preload" href="icons/icon-512.png" as="image" fetchpriority="high">
+    <link rel="preload" href="main.dart.js" as="script">
     <link rel="preconnect" href="https://api.toj.delivery">
     <script src="startup.js" defer></script>
     <script src="telegram.js" defer></script>
     <script src="flutter_bootstrap.js" defer></script>
   </head>
   <body>
-    <div id="startup" role="status"><img src="icons/icon-192.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>
+    <div id="startup" role="status"><img src="icons/icon-512.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>
     <noscript>Для работы tojdelivery включите JavaScript.</noscript>
   </body>
 </html>
