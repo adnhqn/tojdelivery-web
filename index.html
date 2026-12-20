@@ -4,32 +4,56 @@
     <meta charset="utf-8">
     <base href="/">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="description" content="tojdelivery — заказать еду и продукты с доставкой.">
+    <meta name="description" content="tojdelivery — доставка всего необходимого: продуктов, товаров и покупок из магазинов.">
     <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" id="theme-color">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="icons/icon-192.png">
     <title>tojdelivery</title>
+    <script id="appearance">
+(() => {
+  const key = 'tojdelivery.appearance.startup';
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  let mode = 'system';
+  try { mode = localStorage.getItem(key) || 'system'; } catch (_) { /* Theme works without storage. */ }
+  const apply = () => {
+    window.tojAppearanceMode = mode;
+    const dark = mode === 'dark' || (mode === 'system' && media.matches);
+    document.documentElement.dataset.appearance = dark ? 'dark' : 'light';
+    document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+    document.getElementById('theme-color')?.setAttribute('content', dark ? '#000000' : '#ffffff');
+  };
+  window.tojSetAppearance = value => {
+    mode = ['light', 'dark', 'system'].includes(value) ? value : 'system';
+    apply();
+    try { localStorage.setItem(key, mode); } catch (_) { /* Flutter reports its own persistence errors. */ }
+  };
+  if (!['light', 'dark', 'system'].includes(mode)) mode = 'system';
+  media.addEventListener('change', apply);
+  apply();
+})();
+    </script>
     <style>
       html, body { margin: 0; background: #fff; color: #000; font: 1rem system-ui, sans-serif; }
       #startup { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; padding: 16px; }
       #startup img { width: min(128px, 35vmin); height: auto; border-radius: 23%; }
       @media (prefers-color-scheme: dark) { html, body { background: #000; color: #fff; } }
+      html[data-appearance="light"], html[data-appearance="light"] body { background: #fff; color: #000; }
+      html[data-appearance="dark"], html[data-appearance="dark"] body { background: #000; color: #fff; }
       @media (prefers-reduced-motion: no-preference) {
         #startup img { animation: pulse 850ms ease-in-out infinite alternate; }
         @keyframes pulse { from { transform: scale(.92); opacity: .76; } to { transform: scale(1.04); opacity: 1; } }
       }
     </style>
     <link rel="preload" href="icons/icon-512.png" as="image" fetchpriority="high">
-    <link rel="preload" href="main.dart.js?v=2.4.0%2B6.7c90b3f05e48" as="script">
+    <link rel="preload" href="main.dart.js?v=2.4.0%2B6.f66192470de0" as="script">
     <link rel="preconnect" href="https://api.toj.delivery">
-    <script src="startup.js?v=2.4.0%2B6.7c90b3f05e48" defer></script>
-    <script src="telegram.js?v=2.4.0%2B6.7c90b3f05e48" defer></script>
-    <script src="flutter_bootstrap.js?v=2.4.0%2B6.7c90b3f05e48" defer></script>
+    <script src="startup.js?v=2.4.0%2B6.f66192470de0" defer></script>
+    <script src="telegram.js?v=2.4.0%2B6.f66192470de0" defer></script>
+    <script src="flutter_bootstrap.js?v=2.4.0%2B6.f66192470de0" defer></script>
   </head>
   <body>
     <div id="startup" role="status"><img src="icons/icon-512.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>
