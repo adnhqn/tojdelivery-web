@@ -43,17 +43,20 @@
       @media (prefers-color-scheme: dark) { html, body { background: #000; color: #fff; } }
       html[data-appearance="light"], html[data-appearance="light"] body { background: #fff; color: #000; }
       html[data-appearance="dark"], html[data-appearance="dark"] body { background: #000; color: #fff; }
+      #startup:has(button) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px; text-align: center; font: 1rem/1.5 system-ui, sans-serif; }
+      #startup button { padding: 10px 24px; min-height: 48px; border-radius: 24px; border: 1px solid; color: inherit; background: transparent; cursor: pointer; font: inherit; }
+      #startup button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
       @media (prefers-reduced-motion: no-preference) {
         #startup img { animation: pulse 850ms ease-in-out infinite alternate; }
         @keyframes pulse { from { transform: scale(.92); opacity: .76; } to { transform: scale(1.04); opacity: 1; } }
       }
     </style>
     <link rel="preload" href="icons/icon-512.png" as="image" fetchpriority="high">
-    <link rel="preload" href="main.dart.js?v=2.4.0%2B6.6fa1487aabfa" as="script">
+    <link rel="preload" href="main.dart.js?v=2.4.0%2B6.81ab490964cb" as="script">
     <link rel="preconnect" href="https://api.toj.delivery">
-    <script src="startup.js?v=2.4.0%2B6.6fa1487aabfa" defer></script>
-    <script src="telegram.js?v=2.4.0%2B6.6fa1487aabfa" defer></script>
-    <script src="flutter_bootstrap.js?v=2.4.0%2B6.6fa1487aabfa" defer></script>
+    <script src="startup.js?v=2.4.0%2B6.81ab490964cb" defer></script>
+    <script src="telegram.js?v=2.4.0%2B6.81ab490964cb" defer></script>
+    <script src="flutter_bootstrap.js?v=2.4.0%2B6.81ab490964cb" defer></script>
   </head>
   <body>
     <div id="startup" role="status"><img src="icons/icon-512.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>

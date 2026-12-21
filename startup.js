@@ -1,11 +1,41 @@
 const startup = document.getElementById('startup');
 const bootstrap = document.querySelector('script[src^="flutter_bootstrap.js"]');
 
-bootstrap.addEventListener('error', () => {
-  startup.textContent = 'Не удалось загрузить tojdelivery. Обновите страницу.';
-});
+const startupCopy = {
+  ru: ['Не удалось загрузить приложение.', 'Повторить'],
+  en: ['Could not load the app.', 'Retry'],
+  tg: ['Барнома бор нашуд.', 'Аз нав кӯшиш кардан'],
+  uz: ['Ilova yuklanmadi.', 'Qayta urinish'],
+};
+const slowStart = window.setTimeout(showRetry, 30000);
 
-window.addEventListener('flutter-first-frame', () => startup.remove(), { once: true });
+function showRetry() {
+  window.clearTimeout(slowStart);
+  if (startup.querySelector?.('button')) return;
+  const language = navigator.language?.split('-')[0];
+  const [message, label] = startupCopy[language] ?? startupCopy.ru;
+  startup.lang = startupCopy[language] ? language : 'ru';
+  const text = document.createElement('span');
+  text.textContent = message;
+  const button = document.createElement('button');
+  button.textContent = label;
+  button.addEventListener('click', () => window.location.reload());
+  startup.replaceChildren(text, button);
+}
+
+function scriptFailed(event) {
+  const element = event.target;
+  if (element?.tagName === 'SCRIPT' && element.src &&
+      new URL(element.src).pathname.endsWith('/main.dart.js')) showRetry();
+}
+
+bootstrap.addEventListener('error', showRetry, { once: true });
+window.addEventListener('error', scriptFailed, true);
+window.addEventListener('flutter-first-frame', () => {
+  window.clearTimeout(slowStart);
+  window.removeEventListener('error', scriptFailed, true);
+  startup.remove();
+}, { once: true });
 
 let installPrompt;
 let installed = false;
