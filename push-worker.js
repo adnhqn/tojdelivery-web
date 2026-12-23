@@ -19,7 +19,7 @@ self.addEventListener('notificationclick', event => {
     const tabs = await self.clients.matchAll({type:'window',includeUncontrolled:true});
     const app = tabs.find(c=>new URL(c.url).origin===self.location.origin && new URL(c.url).pathname==='/');
     if (app) {
-      try { return await app.focus(); } catch { /* The window closed. */ }
+      try { return await app.focus(); } catch { }
     }
     return self.clients.openWindow('/');
   })());
