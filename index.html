@@ -2,6 +2,7 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-wbyQgl/biKUD9QsRMfi9xiaEAZIxtajjYNTEWsVoK4o='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://api.toj.delivery https://tile.openstreetmap.org; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://api.toj.delivery wss://api.toj.delivery https://tile.openstreetmap.org https://fonts.gstatic.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <base href="/">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="description" content="tojdelivery — доставка всего необходимого: продуктов, товаров и покупок из магазинов.">
@@ -10,7 +11,7 @@
     <meta id="status-bar" name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="TojDelivery">
+    <meta name="apple-mobile-web-app-title" content="tojdelivery">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -71,11 +72,11 @@
       }
     </style>
     <link rel="preload" href="icons/icon-512.png" as="image" fetchpriority="high">
-    <link rel="preload" href="main.dart.js?v=3.1.0%2B15.2fecc84f0035" as="script">
+    <link rel="preload" href="main.dart.js?v=3.2.0%2B16.cc8b0ef8cdc7" as="script">
     <link rel="preconnect" href="https://api.toj.delivery">
-    <script src="startup.js?v=3.1.0%2B15.2fecc84f0035" defer></script>
-    <script src="push.js?v=3.1.0%2B15.2fecc84f0035" defer></script>
-    <script src="flutter_bootstrap.js?v=3.1.0%2B15.2fecc84f0035" defer></script>
+    <script src="startup.js?v=3.2.0%2B16.cc8b0ef8cdc7" defer></script>
+    <script src="push.js?v=3.2.0%2B16.cc8b0ef8cdc7" defer></script>
+    <script src="flutter_bootstrap.js?v=3.2.0%2B16.cc8b0ef8cdc7" defer></script>
   </head>
   <body>
     <div id="startup" role="status"><img src="icons/icon-512.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>
