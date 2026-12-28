@@ -77,6 +77,15 @@
     localStorage.setItem(ownerKey, user);
     return JSON.stringify(sub.toJSON());
   }
+  const waiting = [];
+  let onLink = link => waiting.push(link);
+  navigator.serviceWorker?.addEventListener('message', event => {
+    if (event.data?.type === 'toj-link' && typeof event.data.link === 'string') onLink(event.data.link);
+  });
+  window.tojPushLinks = listener => {
+    onLink = listener;
+    waiting.splice(0).forEach(link => listener(link));
+  };
   window.tojWebPush = async (op,user,value) => {
     if (op === 'stop') return await stop();
     if (op === 'enable') return await enable(user);
