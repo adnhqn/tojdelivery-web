@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-5xG6j0vmSKeZjIAGniBxM65AbVPLKX08XNdO03sUWFo=' 'sha256-wbyQgl/biKUD9QsRMfi9xiaEAZIxtajjYNTEWsVoK4o='; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://api.toj.delivery https://tile.openstreetmap.org; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://api.toj.delivery wss://api.toj.delivery https://tile.openstreetmap.org https://fonts.gstatic.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="tojdelivery — доставка всего необходимого: продуктов, товаров и покупок из магазинов.">
+    <meta id="color-scheme" name="color-scheme" content="light dark">
+    <meta id="theme-color" name="theme-color" content="#ffffff">
+    <meta id="status-bar" name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="tojdelivery">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+    <title>tojdelivery — доставка еды, продуктов и товаров</title>
+    <meta name="robots" content="noindex">
+    
+    <meta property="og:title" content="tojdelivery — доставка еды, продуктов и товаров">
+    <meta property="og:description" content="Закажите еду, продукты и товары из магазинов вашего города.">
+    <meta property="og:url" content="https://toj.delivery/">
+    <meta property="og:image" content="https://toj.delivery/icons/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="tojdelivery">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"tojdelivery","url":"https://toj.delivery/","logo":"https://toj.delivery/icons/icon-512.png"}</script>
+    <script id="appearance">
+(() => {
+  const key = 'tojdelivery.appearance.startup';
+  const media = window.matchMedia('(prefers-color-scheme: dark)');
+  let mode = 'system';
+  try { mode = localStorage.getItem(key) || 'system'; } catch (_) {}
+  const setMeta = (id, content) => {
+    const current = document.getElementById(id);
+    if (!current || current.content === content) return;
+    const next = current.cloneNode(false);
+    next.content = content;
+    current.replaceWith(next);
+  };
+  const apply = () => {
+    window.tojAppearanceMode = mode;
+    const dark = mode === 'dark' || (mode === 'system' && media.matches);
+    const scheme = dark ? 'dark' : 'light';
+    const color = dark ? '#000000' : '#ffffff';
+    const root = document.documentElement;
+    root.dataset.appearance = scheme;
+    root.style.colorScheme = scheme;
+    root.style.backgroundColor = color;
+    if (document.body) document.body.style.backgroundColor = color;
+    setMeta('color-scheme', scheme);
+    setMeta('status-bar', dark ? 'black' : 'default');
+    setMeta('theme-color', color);
+  };
+  window.tojSetAppearance = value => {
+    mode = ['light', 'dark', 'system'].includes(value) ? value : 'system';
+    apply();
+    try { localStorage.setItem(key, mode); } catch (_) {}
+  };
+  if (!['light', 'dark', 'system'].includes(mode)) mode = 'system';
+  if (media.addEventListener) media.addEventListener('change', apply);
+  else media.addListener(apply);
+  window.addEventListener('pageshow', apply);
+  apply();
+})();
+    </script>
+    <style>
+      html, body { margin: 0; background: #fff; color: #000; font: 1rem system-ui, sans-serif; }
+      #startup { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; padding: 16px; }
+      #startup img { width: min(128px, 35vmin); height: auto; border-radius: 23%; }
+      @media (prefers-color-scheme: dark) { html, body { background: #000; color: #fff; } }
+      html[data-appearance="light"], html[data-appearance="light"] body { background: #fff; color: #000; }
+      html[data-appearance="dark"], html[data-appearance="dark"] body { background: #000; color: #fff; }
+      #startup:has(button) { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px; text-align: center; font: 1rem/1.5 system-ui, sans-serif; }
+      #startup button { padding: 10px 24px; min-height: 48px; border-radius: 24px; border: 1px solid; color: inherit; background: transparent; cursor: pointer; font: inherit; }
+      #startup button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+      @media (prefers-reduced-motion: no-preference) {
+        #startup img { animation: pulse 850ms ease-in-out infinite alternate; }
+        @keyframes pulse { from { transform: scale(.92); opacity: .76; } to { transform: scale(1.04); opacity: 1; } }
+      }
+    </style>
+    <link rel="preload" href="icons/icon-512.png" as="image" fetchpriority="high">
+    <link rel="preload" href="releases/404f50d02d7bc5b4c3ba97220ffe2192e5946aaa74bf0e36262735c36f921eef/main.dart.js?v=1.2.0%2B21.cbb23878660b" as="script">
+    <link rel="preconnect" href="https://api.toj.delivery">
+    <script src="startup.js?v=1.2.0%2B21.cbb23878660b" defer></script>
+    <script src="push.js?v=1.2.0%2B21.cbb23878660b" defer></script>
+    <script src="flutter_bootstrap.js?v=1.2.0%2B21.cbb23878660b" defer></script>
+  </head>
+  <body>
+    <div id="startup" role="status"><img src="icons/icon-512.png" width="128" height="128" alt="tojdelivery" fetchpriority="high"></div>
+    <noscript>Для работы tojdelivery включите JavaScript.</noscript>
+  </body>
+</html>

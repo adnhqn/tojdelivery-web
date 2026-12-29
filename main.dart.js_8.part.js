@@ -1,29 +1,62 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,E,C,D={
-bCq(d,e,f,g,h,i,j,k,l){var x=null
-return new A.uh(h,k,d,x,i,x,x,8,j,x,x,x,24,e,!0,g,x,x,!1,x,x,x,x,E.bl,x,!0,x,x,!0,x,!1,x,l.i("uh<0>"))},
-ZQ(){var x=0,w=A.p(y.b),v,u
-var $async$ZQ=A.l(function(d,e){if(d===1)return A.m(e,w)
-for(;;)switch(x){case 0:x=3
-return A.e(C.Il(B.CA,1280),$async$ZQ)
-case 3:u=e
-v=u==null?null:C.bQh(u)
-x=1
-break
-case 1:return A.n(v,w)}})
-return A.o($async$ZQ,w)}},B
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-E=c[2]
-C=c[11]
-D=a.updateHolder(c[8],D)
-B=c[13]
-var z=a.updateTypes([])
-var y={b:A.af("dE?")};(function constants(){var x=a.makeConstList
-B.C3=new A.ai(61e3,"MaterialIcons",!1)
-B.C7=new A.ai(62036,"MaterialIcons",!1)
-B.v2=new A.bk(B.C3,null,null,null,null)
-B.a6T=new A.ai(58673,"MaterialIcons",!1)
-B.Cd=new A.bk(B.a6T,null,null,null,null)
-B.CA=new A.a4W(1,"gallery")
-B.lG=x(["\u041f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a","\u0412\u0442\u043e\u0440\u043d\u0438\u043a","\u0421\u0440\u0435\u0434\u0430","\u0427\u0435\u0442\u0432\u0435\u0440\u0433","\u041f\u044f\u0442\u043d\u0438\u0446\u0430","\u0421\u0443\u0431\u0431\u043e\u0442\u0430","\u0412\u043e\u0441\u043a\u0440\u0435\u0441\u0435\u043d\u044c\u0435"],A.af("E<i>"))})()};
-(a=>{a["Rg3JofoPVASVNmahPf2cVZTOdr8="]=a.current})($__dart_deferred_initializers__);
+B=c[19]
+var z=a.updateTypes([]);(function constants(){B.TB=new A.a("Cover","\u041c\u0443\u049b\u043e\u0432\u0430","Muqova")
+B.Tw=new A.a("Actions","\u0410\u043c\u0430\u043b\u04b3\u043e","Amallar")
+B.TM=new A.a("Replace the photo","\u0418\u0432\u0430\u0437 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0430\u043a\u0441","Suratni almashtirish")
+B.TD=new A.a("Ready","\u041e\u043c\u043e\u0434\u0430","Tayyor")
+B.Ug=new A.a("Clear search","\u041f\u043e\u043a \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u04b7\u0443\u0441\u0442\u0443\u04b7\u04ef","Qidiruvni tozalash")
+B.Tj=new A.a("Reset filters","\u041f\u043e\u043a \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0444\u0438\u043b\u0442\u0440\u04b3\u043e","Filtrlarni tozalash")
+B.Uh=new A.a("Open","\u041a\u0443\u0448\u043e\u0434\u0430","Ochiq")
+B.TW=new A.a("Closed","\u041f\u04ef\u0448\u0438\u0434\u0430","Yopiq")
+B.wI=new A.a("Orders","\u0424\u0430\u0440\u043c\u043e\u0438\u0448\u04b3\u043e","Buyurtmalar")
+B.Tn=new A.a("History","\u0422\u0430\u044a\u0440\u0438\u0445","Tarix")
+B.TL=new A.a("Catalog","\u0424\u0435\u04b3\u0440\u0438\u0441\u0442","Katalog")
+B.Tq=new A.a("Accepting orders","\u049a\u0430\u0431\u0443\u043b\u0438 \u0444\u0430\u0440\u043c\u043e\u0438\u0448\u04b3\u043e","Buyurtmalarni qabul qilish")
+B.Tz=new A.a("Active orders","\u0424\u0430\u0440\u043c\u043e\u0438\u0448\u04b3\u043e\u0438 \u0444\u0430\u044a\u043e\u043b","Faol buyurtmalar")
+B.Ui=new A.a("Pickup","\u0425\u0443\u0434\u0431\u0430\u0440\u04e3","Olib ketish")
+B.TY=new A.a("Delivery","\u0420\u0430\u0441\u043e\u043d\u0438\u0434\u0430\u043d","Yetkazish")
+B.TR=new A.a("Reject order","\u0420\u0430\u0434 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0444\u0430\u0440\u043c\u043e\u0438\u0448","Buyurtmani rad etish")
+B.Um=new A.a("Reason","\u0421\u0430\u0431\u0430\u0431","Sabab")
+B.Uo=new A.a("Accept order","\u049a\u0430\u0431\u0443\u043b \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0444\u0430\u0440\u043c\u043e\u0438\u0448","Buyurtmani qabul qilish")
+B.U9=new A.a("Cancel order","\u0411\u0435\u043a\u043e\u0440 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0444\u0430\u0440\u043c\u043e\u0438\u0448","Buyurtmani bekor qilish")
+B.Uc=new A.a("Back","\u0411\u043e\u0437\u0433\u0430\u0448\u0442","Orqaga")
+B.U7=new A.a("Remove break","\u041d\u0435\u0441\u0442 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0442\u0430\u043d\u0430\u0444\u0444\u0443\u0441","Tanaffusni o\u2018chirish")
+B.UM=new A.a("Add break","\u0418\u043b\u043e\u0432\u0430 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0442\u0430\u043d\u0430\u0444\u0444\u0443\u0441","Tanaffus qo\u2018shish")
+B.Tm=new A.a("Break","\u0422\u0430\u043d\u0430\u0444\u0444\u0443\u0441","Tanaffus")
+B.U1=new A.a("Start","\u041e\u0493\u043e\u0437","Boshlanishi")
+B.U_=new A.a("End","\u0410\u043d\u04b7\u043e\u043c","Tugashi")
+B.Uj=new A.a("Monday","\u0414\u0443\u0448\u0430\u043d\u0431\u0435","Dushanba")
+B.TG=new A.a("Tuesday","\u0421\u0435\u0448\u0430\u043d\u0431\u0435","Seshanba")
+B.TP=new A.a("Wednesday","\u0427\u043e\u0440\u0448\u0430\u043d\u0431\u0435","Chorshanba")
+B.UE=new A.a("Thursday","\u041f\u0430\u043d\u04b7\u0448\u0430\u043d\u0431\u0435","Payshanba")
+B.Ut=new A.a("Friday","\u04b6\u0443\u043c\u044a\u0430","Juma")
+B.UL=new A.a("Saturday","\u0428\u0430\u043d\u0431\u0435","Shanba")
+B.TT=new A.a("Sunday","\u042f\u043a\u0448\u0430\u043d\u0431\u0435","Yakshanba")
+B.TJ=new A.a("Add time slot","\u0418\u043b\u043e\u0432\u0430 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0444\u043e\u0441\u0438\u043b\u0430","Vaqt oralig\u2018ini qo\u2018shish")
+B.UG=new A.a("Owner","\u0421\u043e\u04b3\u0438\u0431","Egasi")
+B.Tx=new A.a("Manager","\u041c\u0435\u043d\u0435\u04b7\u0435\u0440","Menejer")
+B.TH=new A.a("Operator","\u041e\u043f\u0435\u0440\u0430\u0442\u043e\u0440","Operator")
+B.UI=new A.a("Staff member","\u041a\u043e\u0440\u043c\u0430\u043d\u0434","Xodim")
+B.Tu=new A.a("Remove staff member","\u0425\u043e\u0440\u0438\u04b7 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u043a\u043e\u0440\u043c\u0430\u043d\u0434","Xodimni olib tashlash")
+B.Uf=new A.a("Role","\u041d\u0430\u049b\u0448","Rol")
+B.UO=new A.a("Delete","\u041d\u0435\u0441\u0442 \u043a\u0430\u0440\u0434\u0430\u043d","O\u2018chirish")
+B.U4=new A.a("Total orders","\u04b2\u0430\u043c\u0430\u0438 \u0444\u0430\u0440\u043c\u043e\u0438\u0448\u04b3\u043e","Jami buyurtmalar")
+B.Tv=new A.a("Cancelled","\u0411\u0435\u043a\u043e\u0440\u0448\u0443\u0434\u0430","Bekor qilingan")
+B.Ts=new A.a("Revenue","\u0414\u0430\u0440\u043e\u043c\u0430\u0434","Tushum")
+B.Up=new A.a("Commission","\u04b2\u0430\u049b\u049b\u0438 \u0445\u0438\u0437\u043c\u0430\u0442","Komissiya")
+B.Un=new A.a("Delete category","\u041d\u0435\u0441\u0442 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u044f","Toifani o\u2018chirish")
+B.UH=new A.a("Add-on groups","\u0413\u0443\u0440\u04ef\u04b3\u04b3\u043e\u0438 \u0438\u043b\u043e\u0432\u0430\u04b3\u043e","Qo\u2018shimcha guruhlari")
+B.UN=new A.a("Archive product","\u0411\u0430 \u0431\u043e\u0439\u0433\u043e\u043d\u04e3 \u0433\u0443\u0437\u043e\u0448\u0442\u0430\u043d\u0438 \u043c\u043e\u043b","Mahsulotni arxivlash")
+B.TX=new A.a("Create product","\u0421\u043e\u0445\u0442\u0430\u043d\u0438 \u043c\u043e\u043b","Mahsulot yaratish")
+B.TC=new A.a("Save product","\u0417\u0430\u0445\u0438\u0440\u0430 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u043c\u043e\u043b","Mahsulotni saqlash")
+B.wK=new A.a("Hidden","\u041f\u0438\u043d\u04b3\u043e\u043d","Yashirilgan")
+B.wH=new A.a("Create add-on group","\u0421\u043e\u0445\u0442\u0430\u043d\u0438 \u0433\u0443\u0440\u04ef\u04b3\u0438 \u0438\u043b\u043e\u0432\u0430\u04b3\u043e","Qo\u2018shimchalar guruhini yaratish")
+B.TZ=new A.a("Delete group","\u041d\u0435\u0441\u0442 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0433\u0443\u0440\u04ef\u04b3","Guruhni o\u2018chirish")
+B.US=new A.a("Delete add-on","\u041d\u0435\u0441\u0442 \u043a\u0430\u0440\u0434\u0430\u043d\u0438 \u0438\u043b\u043e\u0432\u0430","Qo\u2018shimchani o\u2018chirish")
+B.U0=new A.a("Create add-on","\u0421\u043e\u0445\u0442\u0430\u043d\u0438 \u0438\u043b\u043e\u0432\u0430","Qo\u2018shimcha yaratish")
+B.Ux=new A.a("Name","\u041d\u043e\u043c","Nomi")
+B.TF=new A.a("Create","\u0421\u043e\u0445\u0442\u0430\u043d","Yaratish")
+B.Uq=new A.a("Save","\u0417\u0430\u0445\u0438\u0440\u0430 \u043a\u0430\u0440\u0434\u0430\u043d","Saqlash")})()};
+(a=>{a["Gn2o7c9WUb+3ZUPRsFK8JxePaLQ="]=a.current})($__dart_deferred_initializers__);
