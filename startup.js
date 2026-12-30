@@ -35,7 +35,23 @@ window.addEventListener('flutter-first-frame', () => {
   window.clearTimeout(slowStart);
   window.removeEventListener('error', scriptFailed, true);
   startup.remove();
+  keepFiles();
 }, { once: true });
+
+function keepFiles() {
+  if (!window.tojFiles || !navigator.serviceWorker) return;
+  const later = window.requestIdleCallback ?? (run => window.setTimeout(run, 2000));
+  later(async () => {
+    try {
+      await navigator.serviceWorker.register('/push-worker.js', { scope: '/', updateViaCache: 'none' });
+      const { active } = await navigator.serviceWorker.ready;
+      const code = document.querySelector('link[rel="preload"][as="script"]')?.getAttribute('href').split('/')[1];
+      const loaded = performance.getEntriesByType('resource').map(({ name }) => name)
+        .filter(name => name.startsWith(location.origin + '/releases/'));
+      active.postMessage({ type: 'toj-files', keep: [...window.tojFiles, code], loaded });
+    } catch { }
+  });
+}
 
 let installPrompt;
 let installed = false;
